@@ -7,18 +7,20 @@ macOS first, open source, no telemetry.
 
 ### Tools
 
+**[keyjitsu](https://github.com/martinezooo/keyjitsu)**
+A management app for the ZSA Voyager keyboard. QMK and keymapp handling from a
+native Rust app instead of a browser tab.
+
 **[VanillaShot](https://github.com/martinezooo/VanillaShot)**
 A screenshot and screen-memory tool. It reads the text in what you capture,
 flags anything that looks like a secret, and blacks it out in one click. Built
 with Rust and TypeScript on Tauri.
 
-**[keyjitsu](https://github.com/martinezooo/keyjitsu)**
-A management app for the ZSA Voyager keyboard. QMK and keymapp handling from a
-native Rust app instead of a browser tab.
+### Security demos
 
-**[caido-mcp-server](https://github.com/martinezooo/caido-mcp-server)**
-An MCP server and CLI for the Caido web proxy. Browse, replay and analyse HTTP
-traffic from your terminal or an MCP client. Written in Go.
+**[bitb-html-example](https://github.com/martinezooo/bitb-html-example)**
+A Browser-in-the-Browser phishing page, built to show people what the attack
+looks like during awareness training.
 
 ### Elsewhere
 
