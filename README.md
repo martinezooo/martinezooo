@@ -1,5 +1,7 @@
 ## hack-jitsu
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/martinezooo)
+
 I build small, local-first tools. Most of them exist because I wanted something
 that runs on my own machine and does not phone home.
 
@@ -21,6 +23,10 @@ with Rust and TypeScript on Tauri.
 **[bitb-html-example](https://github.com/martinezooo/bitb-html-example)**
 A Browser-in-the-Browser phishing page, built to show people what the attack
 looks like during awareness training.
+
+### Support my work
+
+If my tools make your day a little easier, you can [support my work on GitHub Sponsors](https://github.com/sponsors/martinezooo). Thanks for using and sharing what I build.
 
 ### Elsewhere
 
